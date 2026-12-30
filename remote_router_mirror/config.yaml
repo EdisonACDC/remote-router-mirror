@@ -1,5 +1,5 @@
-name: Remote Router Mirror (prova)
-version: "0.3.0b1"
+name: Remote Router Mirror
+version: "0.3.0"
 slug: remote_router_mirror
 description: >-
   Si installa e si sblocca SOLO da Remote Dongle Mirror, con una donazione. Installed and unlocked ONLY from
@@ -22,7 +22,7 @@ backup_exclude:
   - unlock.json
 ingress: true
 ingress_port: 8099
-panel_title: Remote Router Mirror (prova)
+panel_title: Remote Router Mirror
 panel_icon: mdi:router-network
 panel_admin: true
 hassio_api: false
