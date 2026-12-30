@@ -1,0 +1,29 @@
+name: Remote Router Mirror (prova)
+version: "0.3.0b1"
+slug: remote_router_mirror
+description: >-
+  Si installa e si sblocca SOLO da Remote Dongle Mirror, con una donazione. Installed and unlocked ONLY from
+  Remote Dongle Mirror, with a donation. La pagina del tuo modem o router dentro Home Assistant, anche da remoto
+url: https://github.com/EdisonACDC/remote-router-mirror
+image: ghcr.io/edisonacdc/remote-router-mirror
+stage: experimental
+arch:
+  - aarch64
+  - amd64
+homeassistant: "2026.12.0"
+init: false
+# Never by itself: no start at boot and no watchdog, not even by hand.
+startup: once
+boot: manual_only
+# /tmp stays in memory: nothing of the browser ever touches the disk.
+tmpfs: true
+# The unlocking is of one Home Assistant: a backup must not carry it to another one.
+backup_exclude:
+  - unlock.json
+ingress: true
+ingress_port: 8099
+panel_title: Remote Router Mirror (prova)
+panel_icon: mdi:router-network
+panel_admin: true
+hassio_api: false
+homeassistant_api: false

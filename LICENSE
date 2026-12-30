@@ -1,0 +1,11 @@
+Remote Router Mirror - Proprietary license
+Copyright (c) 2026 EdisonACDC. All rights reserved.
+
+1. Anyone may install and use the official versions of the app in their own Home Assistant,
+   unlocked with a donation code, and make the backup copies needed for that use.
+2. Without written permission from the author you may not copy, modify, redistribute or
+   sell the app or its code. The rights that the law grants you are not affected.
+3. Third-party software included in the image, such as Chromium, aiohttp and cryptography,
+   stays under its own licenses. FRITZ!Box is a trademark of its owner.
+4. The app is provided "as is", without warranties of any kind. To the extent permitted
+   by law, the author is not liable for damages arising from its use.
