@@ -5,8 +5,8 @@
 ## Italiano
 
 > **Si installa e si sblocca solo da [Remote Dongle Mirror](https://github.com/EdisonACDC/sonoff-dongle-panel), con una
-> donazione.** Installata a mano resta bloccata, e intanto ha scaricato circa 200 MB e ne occupa circa 730. Dona su
-> <https://ko-fi.com/edisonacdc>, poi in Remote Dongle Mirror premi **Ho già donato** e inserisci il codice.
+> donazione di 5 euro.** Installata a mano resta bloccata, e intanto ha scaricato circa 200 MB e ne occupa circa 730. Dona su
+> <https://ko-fi.com/edisonacdc>, poi in Remote Dongle Mirror premi **Ho già donato**, scegli Remote Router Mirror e chiedi il codice.
 
 **Sperimentale. Provata dal vero solo su FRITZ!Box 7590 AX.**
 
@@ -53,8 +53,8 @@ La pagina del tuo modem o router dentro Home Assistant, anche da remoto e dal te
 ## English
 
 > **You install it and unlock it only from [Remote Dongle Mirror](https://github.com/EdisonACDC/sonoff-dongle-panel), with
-> a donation.** Installed by hand it stays locked, and meanwhile it has downloaded about 200 MB and takes about 730. Donate
-> at <https://ko-fi.com/edisonacdc>, then in Remote Dongle Mirror press **I already donated** and enter the code.
+> a donation of 5 euros.** Installed by hand it stays locked, and meanwhile it has downloaded about 200 MB and takes about 730. Donate
+> at <https://ko-fi.com/edisonacdc>, then in Remote Dongle Mirror press **I already donated**, choose Remote Router Mirror and ask for the code.
 
 **Experimental. Tried on real hardware only with FRITZ!Box 7590 AX.**
 
@@ -101,9 +101,9 @@ Was it useful? [Buy me a coffee](https://ko-fi.com/edisonacdc).
 ## Deutsch
 
 > **Sie wird nur in [Remote Dongle Mirror](https://github.com/EdisonACDC/sonoff-dongle-panel) installiert und
-> freigeschaltet, mit einer Spende.** Von Hand installiert bleibt sie gesperrt, hat aber schon etwa 200 MB geladen und
+> freigeschaltet, mit einer Spende von 5 Euro.** Von Hand installiert bleibt sie gesperrt, hat aber schon etwa 200 MB geladen und
 > belegt etwa 730. Spende auf <https://ko-fi.com/edisonacdc>, drücke dann in Remote Dongle Mirror **Ich habe schon
-> gespendet** und gib den Code ein.
+> gespendet**, wähle Remote Router Mirror und fordere den Code an.
 
 **Experimentell. Nur mit der FRITZ!Box 7590 AX wirklich getestet.**
 

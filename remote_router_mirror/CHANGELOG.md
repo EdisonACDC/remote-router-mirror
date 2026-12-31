@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.4.0
+
+**Italiano**
+
+- **Codici per componente:** ogni codice nuovo dice che cosa apre. Questa app si apre solo con un codice che comprende Remote Router Mirror, con una donazione di 5 euro
+- Un codice non valido, o che comprende meno, non sostituisce più quello buono già salvato
+
+**English**
+
+- **Codes for each component:** every new code tells what it opens. This app only opens with a code that includes Remote Router Mirror, with a donation of 5 euros
+- An invalid code, or one that includes less, no longer replaces the good one already saved
+
+**Deutsch**
+
+- **Codes für jede Komponente:** Jeder neue Code sagt, was er freischaltet. Diese App öffnet sich nur mit einem Code, der Remote Router Mirror enthält, mit einer Spende von 5 Euro
+- Ein ungültiger Code oder einer mit weniger Inhalt ersetzt nicht mehr den gespeicherten guten
+
 ## 0.3.0
 
 **Italiano**
