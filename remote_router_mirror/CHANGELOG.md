@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.4.1
+
+**Italiano**
+
+- La pagina bloccata ha il pulsante **Vai a Remote Dongle Mirror**, l'app da cui si sblocca
+
+**English**
+
+- The locked page has the button **Go to Remote Dongle Mirror**, the app that unlocks it
+
+**Deutsch**
+
+- Die gesperrte Seite hat die Schaltfläche **Zu Remote Dongle Mirror**, der App zum Freischalten
+
 ## 0.4.0
 
 **Italiano**
